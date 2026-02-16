@@ -1,0 +1,26 @@
+{
+  "name": "academia-guardian-backend",
+  "version": "1.0.0",
+  "description": "Backend for Academia Guardian with Google OAuth",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "build": "echo 'Backend is using ES modules, no build needed'"
+  },
+  "keywords": ["academia", "guardian", "google-oauth"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "google-auth-library": "^8.8.0",
+    "jsonwebtoken": "^9.0.2",
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "users": [
+    {
+      "id": "1770703348621_mgjqgmhke",
+      "email": "firzaan.cb23@bitsathy.ac.in",
+      "googleId": null,
+      "role": "student",
+      "createdAt": "2026-02-10T06:02:28.621Z"
+    },
+    {
+      "id": "1770741583636_rlceyba9a",
+      "email": "firzaan007@gmail.com",
+      "googleId": null,
+      "role": "admin",
+      "createdAt": "2026-02-10T16:39:43.637Z"
+    },
+    {
+      "id": "1770781055202_yba64fat1",
+      "email": "firzaannavaz.mdu@gmail.com",
+      "googleId": null,
+      "role": "faculty",
+      "createdAt": "2026-02-11T03:37:35.203Z"
+    },
+    {
+      "id": "1770788274465_the3mix1f",
+      "email": "suganth.cb23@bitsathy.ac.in",
+      "googleId": null,
+      "role": "faculty",
+      "createdAt": "2026-02-11T05:37:54.465Z"
+    }
+  ],
+  "admins": [
+    {
+      "id": "1770741583956_bcjzlu4ol",
+      "userId": "1770741583636_rlceyba9a",
+      "fullName": "Firzaan",
+      "organizationName": "BIT",
+      "createdAt": "2026-02-10T16:39:43.956Z"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "1770781055205_5rnt1zgtf",
+      "userId": "1770781055202_yba64fat1",
+      "fullName": "firzaan navaz",
+      "department": "cse",
+      "employeeId": "101",
+      "createdAt": "2026-02-11T03:37:35.205Z"
+    },
+    {
+      "id": "1770788274465_1kpl1jdnz",
+      "userId": "1770788274465_the3mix1f",
+      "fullName": "SUGANTH C L",
+      "department": "Computer Science and Business Systems",
+      "employeeId": "7376232CB157",
+      "createdAt": "2026-02-11T05:37:54.465Z"
+    }
+  ],
+  "students": [
+    {
+      "id": "1770703348631_ldlzm3xix",
+      "userId": "1770703348621_mgjqgmhke",
+      "fullName": "FIRZAAN I",
+      "department": "Computer Science and Business Systems",
+      "studentId": "7376232cb117",
+      "academicYear": "2023-2027",
+      "assignedFacultyId": "1770788274465_1kpl1jdnz",
+      "createdAt": "2026-02-10T06:02:28.631Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "1770788162730_egkfymz8r",
+      "userId": "1770741583636_rlceyba9a",
+      "userName": "Firzaan",
+      "userRole": "admin",
+      "action": "create",
+      "description": "Assigned student FIRZAAN I to faculty firzaan navaz",
+      "timestamp": "2026-02-11T05:36:02.730Z",
+      "targetType": "student",
+      "targetId": "1770703348631_ldlzm3xix"
+    },
+    {
+      "id": "1770788852114_v3auiqfvp",
+      "userId": "1770741583636_rlceyba9a",
+      "userName": "Firzaan",
+      "userRole": "admin",
+      "action": "update",
+      "description": "Reassigned student FIRZAAN I from firzaan navaz to SUGANTH C L",
+      "timestamp": "2026-02-11T05:47:32.114Z",
+      "targetType": "student",
+      "targetId": "1770703348631_ldlzm3xix"
+    }
+  ]
+}
